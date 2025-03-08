@@ -1,5 +1,5 @@
 There are some prerequisites before starting development using the README instructions.
-Development prerequisite installation steps
+**Development prerequisite installation steps**
 
 
 Windows:
@@ -26,3 +26,6 @@ Windows:
 * Run the command `npm install docusaurus`
 
 From here you can follow the instructions on the README
+
+A reference sheet for Markdown language:
+https://www.markdownguide.org/cheat-sheet/
