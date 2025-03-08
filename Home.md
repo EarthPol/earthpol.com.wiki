@@ -29,3 +29,6 @@ From here you can follow the instructions on the README
 
 A reference sheet for Markdown language:
 https://www.markdownguide.org/cheat-sheet/
+
+Docusaurus tutorial:
+https://tutorial.docusaurus.io/docs/category/tutorial---basics
