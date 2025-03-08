@@ -32,3 +32,4 @@ https://www.markdownguide.org/cheat-sheet/
 
 Docusaurus tutorial:
 https://tutorial.docusaurus.io/docs/category/tutorial---basics
+https://docusaurus.io/docs/category/guides
