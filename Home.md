@@ -17,7 +17,7 @@ Windows:
 
 **Enable Powershell execution policy**
 * Open Powershell and run the following:
-Set-ExecutionPolicy Unrestricted -Scope CurrentUser
+`Set-ExecutionPolicy Unrestricted -Scope CurrentUser`
 
 **Install Docusaurus**
 * Open Powershell 7
