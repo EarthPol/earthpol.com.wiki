@@ -20,7 +20,8 @@ Windows:
 `Set-ExecutionPolicy Unrestricted -Scope CurrentUser`
 
 **Install Docusaurus**
-* Open Powershell 7
+* Open Powershell
+* Install Docusaurus by running below command
 * Run the command `npm install docusaurus`
 
 From here you can follow the instructions on the README
