@@ -21,6 +21,10 @@ Windows:
 * Run this command `winget install --id Microsoft.PowerShell --source winget`
 * Restart computer
 
+**Enable Powershell execution policy**
+* Open Powershell and run the following:
+Set-ExecutionPolicy Unrestricted -Scope CurrentUser
+
 **Install Docusaurus**
 * Open Powershell 7
 * Run the command `npm install docusaurus`
