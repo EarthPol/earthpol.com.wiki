@@ -21,6 +21,8 @@ Windows:
 
 **Install Docusaurus**
 * Open Powershell
+* `cd` to the directory where this repository is cloned
+* example: `cd C:\Users\EarthPol\earthpol.com`
 * Install Docusaurus by running below command
 * Run the command `npm install docusaurus`
 
