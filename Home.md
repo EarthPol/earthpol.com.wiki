@@ -15,12 +15,6 @@ Windows:
 * Install node.js using the Windows installer (.msi)
 * https://nodejs.org/en/download
 
-**Install PowerShell 7** if you do not have it.
-* Search for the **Powershell 7** program on your computer. If it is present, skip this step.
-* If it is not present, open the normal Powershell program.
-* Run this command `winget install --id Microsoft.PowerShell --source winget`
-* Restart computer
-
 **Enable Powershell execution policy**
 * Open Powershell and run the following:
 Set-ExecutionPolicy Unrestricted -Scope CurrentUser
